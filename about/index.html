@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About and methodology | SelfHost Automation Atlas</title>
+<meta name="description" content="How SelfHost Automation Atlas collects public GitHub metadata, filters by MIT, Apache-2.0 and BSD licenses, writes original summaries and updates its listings.">
+<link rel="canonical" href="https://isaneslctxuy.github.io/selfhost-atlas/about/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SelfHost Automation Atlas">
+<meta property="og:title" content="About and methodology | SelfHost Automation Atlas">
+<meta property="og:description" content="How SelfHost Automation Atlas collects public GitHub metadata, filters by MIT, Apache-2.0 and BSD licenses, writes original summaries and updates its listings.">
+<meta property="og:url" content="https://isaneslctxuy.github.io/selfhost-atlas/about/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%232c3a47'/%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%23d5dbe1' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/selfhost-atlas/assets/style.css">
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap bar"><a class="brand" href="/selfhost-atlas/">SelfHost Automation Atlas <span>· open-source automation index</span></a><nav class="main" aria-label="Main"><a href="/selfhost-atlas/">Home</a><a href="/selfhost-atlas/about/" aria-current="page">Methodology</a></nav></div></header>
+<main id="main"><div class="wrap">
+<h1>About and methodology</h1>
+<p class="lead">SelfHost Automation Atlas is an independent index of public, permissively licensed open-source projects for self-hosted AI and n8n automation, organized by search scenario.</p>
+<h2>Sources</h2>
+<p>All project data comes from public GitHub repository metadata retrieved through the official GitHub REST API: repository name, owner, description, stars, license, topics, last push time, repository URL and homepage. We do not download or republish README files, source code or workflow JSON files. Collection and “awesome” repositories are used only to discover projects and are never listed as entries.</p>
+<h2>License filter</h2>
+<p>A repository is listed only if the license GitHub reports for it is MIT, Apache-2.0, BSD-2-Clause or BSD-3-Clause. Repositories with other licenses, custom licenses or no detected license are excluded. The license shown on each entry is the value reported at capture time; check the repository before reusing anything.</p>
+<h2>Activity and curation</h2>
+<p>Repositories must have been pushed within roughly the last 18 months, and archived repositories and forks are skipped. Every scenario has a set of required terms, checked against the repository name, description and, where appropriate, topics. Each page lists at most three repositories from the same GitHub owner, keeping the highest-ranked ones, and links to the owner's profile for the remaining matches. A manual deny list removes off-topic results and blocks collections. Repositories with zero stars and no push for more than 12 months are listed last. Stars are shown as a snapshot and are not a quality rating.</p>
+<h2>Scenarios with few projects</h2>
+<p>A scenario needs at least 5 published projects to be included in the sitemap. Smaller scenarios are merged into a related page or marked noindex.</p>
+<ul><li><a href="/selfhost-atlas/scenarios/n8n-bilingual-summary-workflow/">n8n Bilingual Summary Workflows</a>: noindex. Fewer than five directly relevant bilingual summary workflows were found. No other scenario is a close match, so the page remains available to visitors but is excluded from search indexing and the sitemap.</li><li>n8n SEC EDGAR Digest Workflows: merged into <a href="/selfhost-atlas/scenarios/n8n-finance-news-digest/#merged-n8n-sec-edgar-digest">n8n Finance News Digest Workflows</a>. Fewer than five directly relevant SEC filing projects were found. Corporate filings complement financial news, so these projects are shown in a separate section of the finance news digest.</li></ul>
+<h2>Summaries</h2>
+<p>Every summary is written by us from the repository metadata and the scenario. A project that appears in several scenarios has a separate summary for each one. If a newly discovered repository does not yet have a summary, it is held in a pending queue and not published until a summary is written.</p>
+<h2>Update cadence</h2>
+<p>The data pipeline is designed to run automatically on a schedule (planned: weekly). Each run re-queries GitHub, reapplies the filters and rebuilds the site. The capture date, in UTC, is shown on every entry and page. The current data was captured on 2026-12-29 (UTC).</p>
+<h2>Disclosure</h2>
+<p>We sell one related kit; listings are not paid placements and are not affected by it.</p>
+<h2>Corrections</h2>
+<p>If a listing is wrong, outdated or should be removed, email <a href="mailto:support@crismon.studio">support@crismon.studio</a> to request a correction or removal.</p>
+<aside class="maintainers" aria-labelledby="maintainers-heading">
+<h2 id="maintainers-heading">From the maintainers</h2>
+<ul><li><a href="https://www.creem.io/product/prod_2ddNKvDGDzIaESezI5xSXg" rel="noopener">TideMark n8n Kit ($19): ready-to-import starter workflows</a> (our own product)</li><li><a href="https://tidemark.beehiiv.com/subscribe" rel="noopener">潮痕 · TideMark newsletter (free)</a></li></ul>
+</aside>
+</div></main>
+<footer class="site"><div class="wrap"><a href="/selfhost-atlas/about/">About &amp; methodology</a><a href="/selfhost-atlas/privacy/">Privacy</a><a href="/selfhost-atlas/terms/">Terms</a><p>Independent index. Not affiliated with n8n GmbH or GitHub. Project data comes from public GitHub repository metadata.</p><p>Corrections and removal requests: <a href="mailto:support@crismon.studio">support@crismon.studio</a></p></div></footer>
+</body>
+</html>
